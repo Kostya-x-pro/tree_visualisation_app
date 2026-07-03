@@ -1,0 +1,108 @@
+.tree {
+  padding: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 16px;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0.8) 0%,
+    rgba(15, 23, 42, 0.58) 100%
+  );
+}
+
+.switcherSpacer {
+  display: block;
+  width: 0;
+  height: 0;
+}
+
+.nodeRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.toggleButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #94a3b8;
+  cursor: pointer;
+  flex: 0 0 20px;
+}
+
+.toggleIcon {
+  font-size: 12px;
+}
+
+.togglePlaceholder {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+}
+
+.nodeLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  color: #f8fafc;
+}
+
+.nodeButton {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+}
+
+.nodeButton:hover {
+  background: rgba(79, 140, 255, 0.12);
+}
+
+.nodeLabelSelected {
+  background: rgba(79, 140, 255, 0.18);
+  outline: 1px solid rgba(96, 165, 250, 0.26);
+}
+
+.nodeIcon {
+  font-size: 16px;
+  flex: 0 0 auto;
+}
+
+.folderIcon {
+  color: #8fb7ff;
+}
+
+.fileIcon {
+  color: #e2e8f0;
+}
+
+.nodeTitle {
+  color: inherit;
+}
+
+.nodeTag {
+  margin-inline-start: auto;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.folderTag {
+  color: #8fb7ff;
+  background: rgba(59, 130, 246, 0.16);
+}
+
+.fileTag {
+  color: #cbd5e1;
+  background: rgba(148, 163, 184, 0.14);
+}
