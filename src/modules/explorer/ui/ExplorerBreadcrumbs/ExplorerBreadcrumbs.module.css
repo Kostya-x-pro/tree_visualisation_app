@@ -1,0 +1,12 @@
+.breadcrumbs {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.current {
+  color: #ffffff;
+}
+
+.separator {
+  color: #64748b;
+}
